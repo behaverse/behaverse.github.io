@@ -30,7 +30,7 @@ links:
     href: https://behaverse.org/studyflow-modeler/app
   - title: Documentation
     icon: iconify bi:book
-    href: https://behaverse.org/studyflow/docs
+    href: https://behaverse.org/studyflow-modeler/docs/
   - title: GitHub
     icon: iconify bi:github
     href: https://github.com/behaverse/studyflow-modeler
@@ -40,30 +40,38 @@ links:
 
 # {{< meta title >}} {#studyflow .unnumbered .unlisted}
 
-[{{< meta subtitle >}}]{.sf-tagline}
-
-[{{< meta description >}}]{.sf-sub}
+::: {.sf-lead}
+{{< meta description >}}
+:::
 
 ::: {.sf-actions}
-[Open the modeler](https://behaverse.org/studyflow-modeler/app){.sf-btn .sf-btn-primary}
-[<i class="bi bi-book"></i> Documentation](https://behaverse.org/studyflow/docs){.sf-btn}
-[<i class="bi bi-github"></i> GitHub](https://github.com/behaverse/studyflow-modeler){.sf-btn}
+[Open the modeler](https://behaverse.org/studyflow-modeler/app){.sf-btn}
+[Documentation](https://behaverse.org/studyflow-modeler/docs/)
+[GitHub](https://github.com/behaverse/studyflow-modeler)
 :::
 :::
 
 ```{=html}
 <div class="sf-frame">
-  <video autoplay muted loop playsinline controls poster="../assets/img/studyflow/hero-poster.webp" aria-label="A study simulated in the Studyflow Modeler, with tokens moving from consent through screening and random allocation to the analysis and its claim.">
+  <video autoplay muted loop playsinline controls width="1390" height="696" poster="../assets/img/studyflow/hero-poster.webp" aria-label="A study simulated in the Studyflow Modeler, with tokens moving from consent through screening and random allocation to the analysis and its claim.">
     <source src="../assets/img/studyflow/hero-simulate.mp4" type="video/mp4">
   </video>
 </div>
 <p class="sf-caption">A small study, simulated in the Studyflow Modeler.</p>
+<script>
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const video = document.querySelector(".sf-frame video");
+    video.autoplay = false;
+    video.pause();
+  }
+</script>
 ```
 
-::: {.sf-section}
 ## A study, described once
 
-[Every audience gets its own copy of a study, and the copies drift apart. Studyflow keeps the whole study in one image that you can view, edit, and run.]{.sf-lead}
+::: {.sf-lead}
+Every audience gets its own copy of a study, and the copies drift apart. Studyflow keeps the whole study in one image that you can view, edit, and run.
+:::
 
 ```{=html}
 <div class="sf-flow">
@@ -73,59 +81,42 @@ links:
   </ul>
   <i class="bi bi-arrow-right sf-arrow" aria-hidden="true"></i>
   <figure class="sf-png">
-    <img src="../assets/img/studyflow/study.studyflow.png" alt="A Studyflow diagram of a small study saved as a PNG image, which also carries the study itself.">
-    <figcaption><i class="bi bi-file-earmark-image"></i> study.png</figcaption>
+    <img src="../assets/img/studyflow/study.studyflow.png" width="1104" height="534" alt="A Studyflow diagram of a small study saved as a PNG image, which also carries the study itself.">
+    <figcaption>study.png</figcaption>
   </figure>
 </div>
 ```
-:::
 
-::: {.sf-section}
-
-::: {.sf-feature}
-::: {}
 ### Experimental design as a diagram
 
 Consent, screening, allocation, standard data formats, and cognitive tasks are elements of the notation, each holding the parameters the study uses.
-:::
-![](/assets/img/studyflow/design-inspector.webp){fig-alt="The Studyflow Modeler with a small study on the canvas and the inspector of the random allocation gateway, set to block randomization with a 1:1 ratio and blocks of four."}
-:::
 
-::: {.sf-feature .sf-flip}
-::: {}
+![](/assets/img/studyflow/design-inspector.webp){width=1800 height=810 fig-alt="The Studyflow Modeler with a small study on the canvas and the inspector of the random allocation gateway, set to block randomization with a 1:1 ratio and blocks of four."}
+
 ### Human and artificial participants
 
 The same diagram runs with participants in a web browser, with language models, or with simulated agents.
-:::
-![](/assets/img/studyflow/runner-task.webp){fig-alt="A cognitive task from the Behaverse battery running in the Studyflow browser runner."}
-:::
 
-::: {.sf-feature}
-::: {}
+![](/assets/img/studyflow/runner-task.webp){.sf-narrow width=1400 height=832 fig-alt="A cognitive task from the Behaverse battery running in the Studyflow browser runner."}
+
 ### Analysis as part of the protocol
 
 Each research question ends in a claim statement, selected by a decision rule that is registered before data collection.
-:::
-![](/assets/img/studyflow/analyze-claims.webp){fig-alt="An analysis drawn in Studyflow, from a message that all participants are done, through the Flanker effect by group, to a gateway that ends at Supported or Not supported."}
-:::
 
-::: {.sf-feature .sf-flip}
-::: {}
+![](/assets/img/studyflow/analyze-claims.webp){width=970 height=310 fig-alt="An analysis drawn in Studyflow, from a message that all participants are done, through the Flanker effect by group, to a gateway that ends at Supported or Not supported."}
+
 ### Documents as views of the diagram
 
 Schedules, CONSORT participant flows, checklists, and provenance records are generated from the diagram, so they remain consistent by construction.
-:::
-![](/assets/img/studyflow/report-views.webp){fig-alt="The schedule the modeler draws for a SPIRIT 2025 trial protocol, each visit a bar on one time axis, with tabs for the study's checklist and provenance log."}
-:::
 
-::: {.sf-feature}
-::: {}
+![](/assets/img/studyflow/report-views.webp){width=1500 height=822 fig-alt="The schedule the modeler draws for a SPIRIT 2025 trial protocol, each visit a bar on one time axis, with tabs for the study's checklist and provenance log."}
+
 ### Deviations from the registered protocol
 
 The registered and the executed study are one file at two points in time, so every deviation appears as a line-by-line difference.
-:::
+
 ```{=html}
-<pre class="sf-diff" aria-label="A diff in which the block size of the allocation gateway changed from 4 to 2"> Allocate:
+<pre class="sf-diff"> Allocate:
    type: ExclusiveGateway
    name: Which group?
    cognitive:RandomGateway:
@@ -133,6 +124,3 @@ The registered and the executed study are one file at two points in time, so eve
      allocationRatio: "1:1"
 <span class="del">-    blockSize: 4</span><span class="add">+    blockSize: 2</span></pre>
 ```
-:::
-
-:::
