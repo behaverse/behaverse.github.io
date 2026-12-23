@@ -113,11 +113,9 @@ body.sf-landing h2 { border-bottom: 0; margin-top: 0; }
 .sf-outputs li { text-align: center; }
 .sf-outputs svg { width: 5rem; margin: 0 auto 0.5rem; }
 .sf-features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 1.5rem; }
-.sf-features article { display: flex; flex-direction: column; overflow: hidden; border: 1px solid #d6d3d1; border-radius: 0.5rem; }
+.sf-features article { overflow: hidden; border: 1px solid #d6d3d1; border-radius: 0.5rem; }
 .sf-features svg { padding: 0.75rem; border-bottom: 1px solid #e7e5e4; background: #f7f6f5; }
-.sf-features article > :not(svg) { margin: 0 1rem; }
-.sf-features article > h3 { margin-top: 1rem; font-size: 1.15rem; }
-.sf-features article > a { align-self: flex-start; margin-top: 0.25rem; margin-bottom: 1rem; font-weight: 500; }
+.sf-features h3 { margin: 0; padding: 1rem; font-size: 1.15rem; }
 @media (max-width: 768px) {
   .sf-features { grid-template-columns: minmax(0, 1fr); }
   .sf-outputs { grid-template-columns: 1fr 1fr; }

@@ -110,7 +110,6 @@ Protocol, experiment, analysis, and paper usually live in separate files that st
       <path class="edge" marker-end="url(#sf-head)" d="M168 36H216V58"/><path class="edge" marker-end="url(#sf-head)" d="M168 104H216V82"/><g class="gold"><circle cx="216" cy="70" r="11"/></g>
     </svg>
     <h3>Draw it</h3>
-    <a href="https://behaverse.org/studyflow-modeler/app">Open the modeler&nbsp;<span aria-hidden="true">→</span></a>
   </article>
   <article>
     <svg class="sf-fig" viewBox="0 0 240 140" role="img" aria-label="A participant's screen showing a Flanker trial.">
@@ -118,7 +117,6 @@ Protocol, experiment, analysis, and paper usually live in separate files that st
       <text x="120" y="68" class="stimulus">&lt;&lt;&gt;&lt;&lt;</text>
     </svg>
     <h3>Run it</h3>
-    <a href="https://behaverse.org/studyflow-modeler/docs/tutorial.html">Run your first study&nbsp;<span aria-hidden="true">→</span></a>
   </article>
   <article>
     <svg class="sf-fig" viewBox="0 0 240 140" role="img" aria-label="Two versions of a study compared as text: the block size changed from 4 to 2.">
@@ -127,7 +125,6 @@ Protocol, experiment, analysis, and paper usually live in separate files that st
       <rect class="added" x="0" y="77" width="240" height="26"/><text x="12" y="95" class="code">+ blockSize: 2</text>
     </svg>
     <h3>Compare it</h3>
-    <a href="https://behaverse.org/studyflow-modeler/docs/runs.html#run-history">How runs are recorded&nbsp;<span aria-hidden="true">→</span></a>
   </article>
 </div>
 <script>
